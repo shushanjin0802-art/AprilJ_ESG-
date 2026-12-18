@@ -1,0 +1,2 @@
+Work only in shushanjin0802-art/AprilJ_ESG- on a dedicated branch. Preserve original submissions outside Git. Never publish raw files, CVs, personal details, secrets or cached private workbook data. Check staged paths and generated outputs. No force pushes.
+Register sources before extraction. Separate issuer facts, calculations and assumptions. Do not label assistant work as April’s analysis. Run the tests in README.md before review.

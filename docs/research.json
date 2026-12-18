@@ -1,0 +1,145 @@
+{
+  "years": [
+    2024,
+    2025
+  ],
+  "metrics": {
+    "Group net margin \u00b7 %": [
+      21.83371862615588,
+      19.179714091218514
+    ],
+    "Operating cash / sales \u00b7 %": [
+      27.328269484808455,
+      28.103017926026777
+    ],
+    "Current ratio \u00b7 \u00d7": [
+      1.2700634632819583,
+      1.4973614200357626
+    ],
+    "Net debt / adjusted EBITDA \u00b7 \u00d7": [
+      1.9677816901408451,
+      2.146844898761549
+    ]
+  },
+  "bridge": {
+    "offshore": -71,
+    "onshore": 238,
+    "flexible": -543,
+    "trading": -340,
+    "consolidation": 123
+  },
+  "peers": [
+    {
+      "year": 2024,
+      "company": "Enel",
+      "direct": 255.86786071668334,
+      "combined": 317.93481702914613,
+      "delta": null
+    },
+    {
+      "year": 2025,
+      "company": "Enel",
+      "direct": 235.85492743882708,
+      "combined": 294.9742364274513,
+      "delta": -1.25
+    },
+    {
+      "year": 2024,
+      "company": "RWE",
+      "direct": 2197.8203434610305,
+      "combined": 2213.920079260238,
+      "delta": null
+    },
+    {
+      "year": 2025,
+      "company": "RWE",
+      "direct": 2943.6124347628775,
+      "combined": 2956.0925799863853,
+      "delta": -1.3500000000000014
+    }
+  ],
+  "gaps": [
+    0.01,
+    0.0
+  ],
+  "ets_change": -52,
+  "sources": [
+    {
+      "source_id": "R",
+      "provider": "RWE",
+      "dataset": "Annual Report",
+      "reporting_year": "2024-2025",
+      "publication_date": "",
+      "retrieved_at": "2026-12-18",
+      "source_url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2025-GJ/RWE-Annual-Report-2025.pdf",
+      "file_name": "rwe.pdf",
+      "checksum": "53bafc8a3010bc72e6c21009ea3e1407fe6fba4cd4e21eae3da6bc9449722351",
+      "licence": "Publisher terms, no reuse assumed",
+      "redistribution_allowed": "no raw redistribution",
+      "original_unit": "MtCO2e",
+      "reporting_boundary": "Group E1-6",
+      "source_page": "PDF 114,115,166",
+      "data_status": "reported",
+      "verification_status": "machine checks only"
+    },
+    {
+      "source_id": "X",
+      "provider": "RWE",
+      "dataset": "Annual Report Tables",
+      "reporting_year": "2024-2025",
+      "publication_date": "",
+      "retrieved_at": "2026-12-18",
+      "source_url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2025-GJ/RWE-Annual-Report-2025-Tables.xlsx",
+      "file_name": "rwe-Tables.xlsx",
+      "checksum": "3855538dcd31c57ebb1cbd7bc006af0b2aeacc09a0cef0aac7a14a4502bc0ca9",
+      "licence": "Publisher terms, no reuse assumed",
+      "redistribution_allowed": "no raw redistribution",
+      "original_unit": "EUR million",
+      "reporting_boundary": "Group, adjusted measures core only",
+      "source_page": "See src/build.py cell map",
+      "data_status": "reported",
+      "verification_status": "machine checks only"
+    },
+    {
+      "source_id": "E",
+      "provider": "Enel",
+      "dataset": "Integrated Annual Report",
+      "reporting_year": "2024-2025",
+      "publication_date": "",
+      "retrieved_at": "2026-12-18",
+      "source_url": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/integrated-annual-report_2025.pdf",
+      "file_name": "enel.pdf",
+      "checksum": "b217cd2ddd31a127601a439739af36d04c016c36847b6f5500053fb797a4d038",
+      "licence": "Publisher terms, no reuse assumed",
+      "redistribution_allowed": "no raw redistribution",
+      "original_unit": "MtCO2e and EUR million",
+      "reporting_boundary": "Group including operational control for emissions",
+      "source_page": "PDF 34,147",
+      "data_status": "reported",
+      "verification_status": "machine checks only"
+    },
+    {
+      "source_id": "A",
+      "provider": "EEA",
+      "dataset": "EU ETS indicator",
+      "reporting_year": "2005-2025",
+      "publication_date": "2026-11-09",
+      "retrieved_at": "2026-12-18",
+      "source_url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emissions-under-the",
+      "file_name": "ets",
+      "checksum": "db696637f536730d36d5d57e8aa1b3e8605afa2a76ddbfc97b625845cb7351eb",
+      "licence": "Publisher terms, no reuse assumed",
+      "redistribution_allowed": "no raw redistribution",
+      "original_unit": "%",
+      "reporting_boundary": "EEA stationary installations",
+      "source_page": "Opening paragraph",
+      "data_status": "reported",
+      "verification_status": "machine checks only"
+    }
+  ],
+  "growth": {
+    "revenue": -27.22919418758256,
+    "adj_ebitda": -10.440140845070422,
+    "cfo": -25.16616314199396
+  }
+}
