@@ -1,0 +1,54 @@
+:root{--ink:#113e34;--muted:#49645c;--paper:#fbfaf5;--rule:#ccd7ce;--accent:#a86539;--pale:#eaf0e8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+a{color:inherit;text-underline-offset:4px}a:hover{color:#965125}
+.skip{position:absolute;top:-100px}.skip:focus{top:0;background:white;z-index:3}
+.top,nav,.brand,.row,.actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.top,.row{justify-content:space-between}header{border-bottom:1px solid var(--rule)}
+.top{padding:21px 0}.brand{gap:12px;font:26px Georgia,serif;letter-spacing:-1px}
+.brand span{background:var(--ink);color:var(--paper);font:20px/42px Georgia;text-align:center;width:42px;border-radius:50%}
+nav,.button,.textlink{font-size:14px;font-weight:600}
+nav a,.brand,.button,.card,.back{text-decoration:none}
+.hero{background:#e5eee6;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:0;height:100%;width:57%;bottom:0}
+.hero .wrap{position:relative;padding:78px 0 84px}
+.eyebrow,.back,small{font:600 11px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.55px;color:var(--muted)}
+h1,h2,h3{font:400 1em/1.07 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:18px 0}
+h1{font-size:clamp(44px,5.25vw,80px)}h2{font-size:clamp(34px,3.4vw,50px)}h3{font-size:28px;letter-spacing:-.025em}
+.hero p,.lead{font-size:18px;line-height:1.62;max-width:49ch;color:var(--muted)}
+.hero p{width:46%}.actions{margin-top:32px}
+.button{background:var(--ink);color:white;padding:14px 21px;border-radius:3px}.button:hover{background:#23644e;color:white}
+section.wrap,article.wrap{padding:52px 0 66px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.card,.panel{padding:26px;border:1px solid var(--rule);background:#fffefa;border-radius:5px}
+.card{display:flex;flex-direction:column;min-height:240px}.card:hover{border-color:var(--ink)}
+.card p{color:var(--muted);font-size:15px;margin-top:0}.card small{margin-top:auto;letter-spacing:.7px;font-size:10px}
+.card:first-child{background:var(--ink);color:#fff}.card:first-child :is(p,small,.eyebrow){color:#d4e5d6}
+.arrow{font-size:22px}
+article h1{max-width:22ch;margin:30px 0 18px;font-size:clamp(40px,5vw,68px)}
+article .lead{max-width:67ch}
+.panel{padding:clamp(16px,3vw,40px);margin:32px 0}
+.split{display:grid;grid-template-columns:1.35fr 1fr;gap:6%}
+p,li{max-width:75ch}li{margin:10px 0}article p{color:#324e46}
+.note,figcaption{font-size:14px;color:var(--muted);margin:16px 0 0}
+figure{margin:24px 0}
+select,input{font:inherit;accent-color:var(--ink);max-width:100%;color:inherit}
+select{background:white;border:1px solid #8a9e93;padding:9px}
+.bar{display:grid;grid-template-columns:minmax(112px,22%) 1fr auto;align-items:center;gap:16px;margin:12px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.track{background:var(--pale);height:18px;position:relative}.track i{display:block;background:#236553;height:100%;position:absolute}
+.track i.neg{background:var(--accent)}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:15px 32px}
+input[type=range]{display:block;width:100%;margin:12px 0}
+output{font-weight:bold;font-variant-numeric:tabular-nums}
+details{margin:18px 0;border-top:1px solid var(--rule);padding:16px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600}
+footer{padding:30px 0;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
+@media(max-width:950px){.grid,.controls{grid-template-columns:repeat(2,1fr)}.hero svg{width:49%}.hero .wrap{padding:52px 0}}
+@media(max-width:740px){
+.top,nav{gap:12px}.top{padding:14px 0}nav{width:100%;justify-content:space-between;font-size:12px;gap:8px}
+.grid,.split{display:block}.card{margin:14px 0;min-height:0}
+.hero .wrap{padding:38px 0 224px}.hero p{width:100%;font-size:16px}.hero svg{width:100%;height:215px}
+.actions{gap:16px;margin-top:20px}.button{padding:12px}.bar{font-size:13px;gap:8px;grid-template-columns:94px 1fr auto}
+section.wrap,article.wrap{padding:34px 0}.controls{grid-template-columns:1fr}
+}

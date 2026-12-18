@@ -1,0 +1,62 @@
+[
+  {
+    "id":"rwe","title":"Financial Due Diligence","label":"RWE · Earnings quality","sources":"XR",
+    "question":"Which businesses drove the fall in adjusted EBITDA, and did cash generation move in step?",
+    "context":"A buyer needs to separate trading performance from changes in valuation and the cost of building new capacity.",
+    "method":"Reconcile group profit, assets, cash and issuer-defined debt. Sum the changes in the five core EBITDA lines. Compare cash flow with group sales separately.",
+    "finding":"Flexible Generation was the largest drag on adjusted EBITDA. Onshore Wind/Solar offset part of it. Operating cash fell faster than core adjusted EBITDA, while operating cash per euro of group sales rose as sales fell even faster.",
+    "implication":"Ask for a working-capital roll-forward and the split between maintenance and growth spending before projecting distributable cash.",
+    "limit":"Adjusted results cover core business. The group subtotal before financial result and tax includes other effects. The bridge does not establish recurring EBITDA. April’s workbook and normalization judgments await review.",
+    "skills":"Excel modelling · Statement reconciliation · Python"
+  },
+  {
+    "id":"carbon","title":"ESG & Carbon Analytics","label":"European power · Peer comparison","sources":"RXE",
+    "question":"Can direct emissions fall while carbon intensity rises?",
+    "context":"Falling revenue can increase a carbon ratio even when a company emits less. This matters when comparing transition performance across different business mixes.",
+    "method":"Join annual group revenue in EUR millions to gross emissions in million tonnes. Convert to tonnes before dividing. Compare Scope 1 separately from Scope 1 plus market-based Scope 2.",
+    "finding":"Both issuers reported lower direct emissions in FY2025. RWE’s direct emissions per euro rose as its revenue contracted. Enel’s fell.",
+    "implication":"Review production volumes and realized prices before attributing a change to plant efficiency. Compare generation intensity separately when matched boundaries are available.",
+    "limit":"Two years only. Enel recalculated selected 2024 emissions and includes operational control beyond consolidation. RWE uses sales excluding energy taxes. Enel uses group revenue. This is a screening comparison, not a sector ranking. See the RWE discrepancy in Reporting.",
+    "skills":"GHG accounting · SQL joins · Comparability assessment"
+  },
+  {
+    "id":"risk","title":"Climate Risk Lab","label":"EU ETS · Stress testing","sources":"A",
+    "question":"How much of a carbon price shock reaches operating earnings?",
+    "context":"An installation may have free allowances and contracted protection. Group emissions cannot establish its net compliance exposure.",
+    "method":"Reduce assumed covered tonnes, subtract free allowances with a floor at zero, then apply the unhedged price increase. Pass-through adds revenue. Hold depreciation constant.",
+    "finding":"The EEA reports a decline in stationary emissions over the period. Its regional series provides context only. All controls below describe a hypothetical business.",
+    "implication":"A larger pass-through cushions operating profit. Incremental capital expenditure reduces the cash proxy without immediately changing EBITDA.",
+    "limit":"No actual hedge books, EUA history or issuer exposure. Ignore taxes, working capital, allowance sales and timing. This is an incremental sensitivity, not a forecast or an NGFS pathway.",
+    "skills":"Scenario design · Operating leverage · Sensitivity analysis"
+  },
+  {
+    "id":"portfolio","title":"Sustainable Investment Lab","label":"Illustrative holdings · WACI","sources":"RXE",
+    "question":"What changes when the same two issuers receive different portfolio weights?",
+    "context":"Portfolio carbon indicators can improve through reallocation without any change at the underlying plants.",
+    "method":"Weight FY2025 Scope 1 plus market-based Scope 2 tonnes per EUR million of group revenue. The remaining allocation goes to Enel. Sum squared weight fractions for concentration.",
+    "finding":"At the selected fiscal year, increasing the RWE weight raises weighted average carbon intensity. Concentration is lowest at equal weights.",
+    "implication":"Separate allocation effects from real-world emissions reductions when interpreting mandate performance.",
+    "limit":"Hypothetical holdings for education only. Both companies operate in energy. Missing EVIC and holding amounts prevent financed-emissions attribution. No PCAF conformity claim or investment advice.",
+    "skills":"Portfolio weights · Carbon intensity · Concentration"
+  },
+  {
+    "id":"reporting","title":"ESG Reporting & Assurance","label":"RWE · Disclosure evidence","sources":"R",
+    "question":"Does RWE’s Scope 1 total agree across the disclosure and the segment breakdown?",
+    "context":"An evidence review should trace totals to the underlying schedules before relying on year-on-year trends.",
+    "method":"Map gross Scope 1 to ESRS E1-6 for the FY2025 report. Subtract the group table on PDF page 114 from the segment total on PDF page 115. Retain the former for analysis.",
+    "finding":"The comparative year has a small difference. The current-year totals agree at displayed precision. The cause remains open.",
+    "implication":"Request unrounded totals and the consolidation perimeter. Consider both climate impacts and financial exposure before assessing materiality.",
+    "limit":"One evidence test. Applicability, transition relief, double materiality and current legal versions are unassessed. A difference alone establishes no breach. No assurance or legal opinion.",
+    "skills":"Evidence mapping · Exception review · ESRS research"
+  },
+  {
+    "id":"data","title":"Data & Methodology","label":"Research infrastructure · Lineage","sources":"RXEA",
+    "question":"Can a reader trace a chart back to a specific filing and repeat the calculation?",
+    "context":"A revised source or a silent unit change can affect every downstream decision.",
+    "method":"Check SHA-256 before reading. Extract known cells and page anchors, validate identities, join on company and year, then export derived values. Inspect an input below.",
+    "finding":"The two-company join produced one observation per issuer and period. The source checks detect a changed snapshot. They cannot establish that management’s original estimates are accurate.",
+    "implication":"Reconcile periods and units before adding a company. Rebuild and compare the output after any source revision.",
+    "limit":"Fixed English layouts, EUR and calendar years only. Missing anchors block the build. Live web pages may change. Raw files stay outside version control.",
+    "skills":"Python · SQLite · Data validation · Source control"
+  }
+]
