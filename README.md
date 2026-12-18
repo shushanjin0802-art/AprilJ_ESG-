@@ -42,7 +42,7 @@ node tests/models.js
 
 ## Ownership and limitations
 
-April supplied the professional context and study direction. Codex assisted with source discovery, original implementation, test execution and provisional interpretations. The displayed calculations come from code. April’s private files have not been integrated or verified. The technical stack illustrates study methods, without claiming independent mastery, employment or client work.
+April supplied the professional context and study direction. AI tools helped identify sources, develop the code, run tests and draft provisional interpretations. The displayed calculations come from code. April’s private files have not been integrated or verified. The technical stack illustrates study methods, without claiming independent mastery, employment or client work.
 
 Preserve missing data and distinguish issuer disclosures from calculations and scenarios. See [third-party notices](THIRD_PARTY_NOTICES.md) and [rights](LICENSE). No investment advice, audit opinion or legal determination.
 
